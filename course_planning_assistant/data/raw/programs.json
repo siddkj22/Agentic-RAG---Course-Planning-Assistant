@@ -1,0 +1,16 @@
+[
+  {
+    "title": "Bachelor of Science in Computer Science - Degree Requirements",
+    "description": "\n            The Computer Science major requires a minimum of 120 credit hours, including:\n            \n            CORE REQUIREMENTS (36 credits):\n            - CS101: Introduction to Computer Science (3 credits)\n            - CS102: Data Structures (3 credits)\n            - CS201: Algorithms (3 credits)\n            - CS250: Computer Architecture (3 credits)\n            - CS301: Database Systems (3 credits)\n            - CS302: Operating Systems (4 credits)\n            - MATH110: Calculus I (4 credits)\n            - MATH120: Discrete Mathematics (3 credits)\n            - MATH210: Linear Algebra (3 credits)\n            - STAT200: Introduction to Statistics (3 credits)\n            - Senior Capstone Project (4 credits)\n            \n            ELECTIVES (12 credits):\n            - Choose 4 courses from CS300-level or above\n            - At least 2 must be CS400-level\n            - CS401 (Machine Learning) or CS402 (AI) recommended\n            \n            GENERAL EDUCATION (24 credits):\n            - Humanities/Social Sciences (12 credits)\n            - Natural Sciences (8 credits)\n            - Writing/Communication (4 credits)\n            \n            FREE ELECTIVES (48 credits):\n            - Any courses to reach 120 total credits\n            - Minimum 30 credits must be upper-division (300-level or above)\n            \n            GRADE REQUIREMENTS:\n            - Minimum 2.0 GPA overall\n            - Minimum 2.5 GPA in major courses\n            - Core courses must be completed with C or better\n            - No more than 2 courses can be repeated\n            \n            RESIDENCY REQUIREMENT:\n            - At least 45 credits must be taken at this institution\n            - At least 50% of major courses must be taken here\n            \n            PREREQUISITE POLICY:\n            - Prerequisites must be satisfied with minimum grade of C unless otherwise specified\n            - Co-requisites may be taken concurrently\n            - Instructor consent can waive prerequisites on a case-by-case basis\n            ",
+    "type": "program_requirements",
+    "program": "Computer Science BS",
+    "source_url": "synthetic"
+  },
+  {
+    "title": "Minor in Data Science - Requirements",
+    "description": "\n            The Data Science minor requires 18 credit hours:\n            \n            REQUIRED COURSES (12 credits):\n            - CS101: Introduction to Computer Science (3 credits)\n            - STAT200: Introduction to Statistics (3 credits)\n            - MATH210: Linear Algebra (3 credits)\n            - CS401: Machine Learning (3 credits)\n            \n            ELECTIVES (6 credits):\n            Choose 2 from:\n            - STAT300: Statistical Learning (3 credits)\n            - CS301: Database Systems (3 credits)\n            - CS201: Algorithms (3 credits)\n            \n            REQUIREMENTS:\n            - Minimum 2.0 GPA in minor courses\n            - All courses must be completed with C or better\n            - At least 9 credits must be unique to the minor (not counting toward major)\n            ",
+    "type": "program_requirements",
+    "program": "Data Science Minor",
+    "source_url": "synthetic"
+  }
+]

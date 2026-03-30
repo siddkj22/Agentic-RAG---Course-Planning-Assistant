@@ -1,0 +1,11 @@
+EXAMPLE 2: Course Plan Output with Justification
+============================================================
+
+Query: What courses should I take next semester?
+
+Context:
+  - Completed: CS101, CS102, MATH110, MATH120
+  - Target Program: Computer Science BS
+  - Target Term: Fall 2026
+
+Response: [See course_planning_assistant demo output]

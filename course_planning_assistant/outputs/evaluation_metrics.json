@@ -1,0 +1,12 @@
+{
+  "total_queries": 27,
+  "citation_coverage_pct": 100.0,
+  "eligibility_correctness_pct": 0.0,
+  "abstention_accuracy_pct": 0.0,
+  "by_category": {
+    "prerequisite_check": 11,
+    "prerequisite_chain": 5,
+    "program_requirements": 6,
+    "not_in_docs": 5
+  }
+}

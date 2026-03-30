@@ -1,0 +1,20 @@
+EXAMPLE 3: Correct Abstention + Guidance
+============================================================
+
+Query: What time does CS301 meet on Tuesdays?
+
+Response:
+ANSWER:
+----------------------------------------
+CS402: Artificial Intelligence
+
+Search algorithms, knowledge representation, planning, and reasoning. Prerequisite: CS201 or CS301.
+
+prerequisites: CS201 OR CS301...
+
+
+CITATIONS:
+----------------------------------------
+[1] CS402: Artificial Intelligence [courses.json] (Chunk 0)
+[2] Course Registration and Credit Limits [policies.json] (Chunk 0)
+[3] Course Registration and Credit Limits [policies.json] (Chunk 1)

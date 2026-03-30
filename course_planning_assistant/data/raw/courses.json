@@ -1,0 +1,182 @@
+[
+  {
+    "title": "CS101: Introduction to Computer Science",
+    "description": "Fundamental concepts of computer science including programming, algorithms, and data structures. No prerequisites required. Introduces students to problem-solving using Python.",
+    "prerequisites": "None",
+    "co_requisites": "",
+    "credits": 3,
+    "department": "Computer Science",
+    "type": "course",
+    "source_url": "synthetic"
+  },
+  {
+    "title": "CS102: Data Structures",
+    "description": "Study of abstract data types, including lists, stacks, queues, trees, and graphs. Implementation and analysis of algorithms. Prerequisite: CS101 with minimum grade of C.",
+    "prerequisites": "CS101 (min grade C)",
+    "co_requisites": "",
+    "credits": 3,
+    "department": "Computer Science",
+    "type": "course",
+    "source_url": "synthetic"
+  },
+  {
+    "title": "CS201: Algorithms",
+    "description": "Design and analysis of algorithms. Sorting, searching, graph algorithms, dynamic programming, greedy algorithms. Prerequisites: CS102 and MATH120.",
+    "prerequisites": "CS102 AND MATH120",
+    "co_requisites": "",
+    "credits": 3,
+    "department": "Computer Science",
+    "type": "course",
+    "source_url": "synthetic"
+  },
+  {
+    "title": "CS301: Database Systems",
+    "description": "Relational database design, SQL, normalization, transactions, and query optimization. Prerequisite: CS102 with minimum grade of B or instructor consent.",
+    "prerequisites": "CS102 (min grade B) OR instructor consent",
+    "co_requisites": "",
+    "credits": 3,
+    "department": "Computer Science",
+    "type": "course",
+    "source_url": "synthetic"
+  },
+  {
+    "title": "CS302: Operating Systems",
+    "description": "Process management, memory management, file systems, and concurrent programming. Lab component included. Prerequisites: CS102 and CS250.",
+    "prerequisites": "CS102 AND CS250",
+    "co_requisites": "",
+    "credits": 4,
+    "department": "Computer Science",
+    "type": "course",
+    "source_url": "synthetic"
+  },
+  {
+    "title": "CS250: Computer Architecture",
+    "description": "Computer organization, instruction sets, assembly language, and digital logic. Prerequisite: CS101.",
+    "prerequisites": "CS101",
+    "co_requisites": "",
+    "credits": 3,
+    "department": "Computer Science",
+    "type": "course",
+    "source_url": "synthetic"
+  },
+  {
+    "title": "CS401: Machine Learning",
+    "description": "Supervised and unsupervised learning, neural networks, deep learning. Prerequisites: CS201, MATH120, and STAT200.",
+    "prerequisites": "CS201 AND MATH120 AND STAT200",
+    "co_requisites": "",
+    "credits": 3,
+    "department": "Computer Science",
+    "type": "course",
+    "source_url": "synthetic"
+  },
+  {
+    "title": "CS402: Artificial Intelligence",
+    "description": "Search algorithms, knowledge representation, planning, and reasoning. Prerequisite: CS201 or CS301.",
+    "prerequisites": "CS201 OR CS301",
+    "co_requisites": "",
+    "credits": 3,
+    "department": "Computer Science",
+    "type": "course",
+    "source_url": "synthetic"
+  },
+  {
+    "title": "MATH110: Calculus I",
+    "description": "Limits, derivatives, integration, and applications. No prerequisites.",
+    "prerequisites": "None",
+    "co_requisites": "",
+    "credits": 4,
+    "department": "Mathematics",
+    "type": "course",
+    "source_url": "synthetic"
+  },
+  {
+    "title": "MATH120: Discrete Mathematics",
+    "description": "Logic, sets, functions, relations, combinatorics, and graph theory. Essential for computer science students. No prerequisites.",
+    "prerequisites": "None",
+    "co_requisites": "",
+    "credits": 3,
+    "department": "Mathematics",
+    "type": "course",
+    "source_url": "synthetic"
+  },
+  {
+    "title": "MATH210: Linear Algebra",
+    "description": "Vector spaces, matrices, eigenvalues, and linear transformations. Prerequisite: MATH110.",
+    "prerequisites": "MATH110",
+    "co_requisites": "",
+    "credits": 3,
+    "department": "Mathematics",
+    "type": "course",
+    "source_url": "synthetic"
+  },
+  {
+    "title": "MATH220: Calculus II",
+    "description": "Techniques of integration, sequences, series, and multivariable calculus. Prerequisite: MATH110 with minimum grade of C.",
+    "prerequisites": "MATH110 (min grade C)",
+    "co_requisites": "",
+    "credits": 4,
+    "department": "Mathematics",
+    "type": "course",
+    "source_url": "synthetic"
+  },
+  {
+    "title": "STAT200: Introduction to Statistics",
+    "description": "Probability, distributions, hypothesis testing, and regression. Prerequisite: MATH110 or equivalent.",
+    "prerequisites": "MATH110 OR equivalent",
+    "co_requisites": "",
+    "credits": 3,
+    "department": "Statistics",
+    "type": "course",
+    "source_url": "synthetic"
+  },
+  {
+    "title": "STAT300: Statistical Learning",
+    "description": "Advanced statistical methods for data analysis. Prerequisites: STAT200 and MATH210.",
+    "prerequisites": "STAT200 AND MATH210",
+    "co_requisites": "",
+    "credits": 3,
+    "department": "Statistics",
+    "type": "course",
+    "source_url": "synthetic"
+  },
+  {
+    "title": "ENG101: Engineering Design",
+    "description": "Introduction to engineering design process. Project-based course. No prerequisites.",
+    "prerequisites": "None",
+    "co_requisites": "",
+    "credits": 3,
+    "department": "Engineering",
+    "type": "course",
+    "source_url": "synthetic"
+  },
+  {
+    "title": "ENG201: Circuit Analysis",
+    "description": "DC and AC circuit analysis, network theorems. Co-requisite: MATH110.",
+    "prerequisites": "None",
+    "co_requisites": "MATH110",
+    "credits": 4,
+    "department": "Engineering",
+    "type": "course",
+    "source_url": "synthetic"
+  },
+  {
+    "title": "BUS210: Project Management",
+    "description": "Project planning, scheduling, and resource management. Open to juniors and seniors.",
+    "prerequisites": "Junior or Senior standing",
+    "co_requisites": "",
+    "credits": 3,
+    "department": "Business",
+    "type": "course",
+    "source_url": "synthetic"
+  },
+  {
+    "title": "PHIL150: Ethics in Technology",
+    "description": "Ethical issues in computing and technology. No prerequisites.",
+    "prerequisites": "None",
+    "co_requisites": "",
+    "credits": 3,
+    "department": "Philosophy",
+    "type": "course",
+    "source_url": "synthetic"
+  }
+]

@@ -1,0 +1,20 @@
+EXAMPLE 1: Correct Eligibility Decision with Citations
+============================================================
+
+Query: Can I take CS301 if I completed CS102 with a B?
+
+Response:
+ANSWER:
+----------------------------------------
+MATH110: Calculus I
+
+Limits, derivatives, integration, and applications. No prerequisites.
+
+prerequisites: None...
+
+
+CITATIONS:
+----------------------------------------
+[1] MATH110: Calculus I [courses.json] (Chunk 0)
+[2] CS301: Database Systems [courses.json] (Chunk 0)
+[3] Grading and Academic Standards [policies.json] (Chunk 0)
